@@ -1,0 +1,203 @@
+{
+  "header": {
+    "title": "GERUS LAB",
+    "brand": "GERUS"
+  },
+  "contact": {
+    "button": "KONTAKT"
+  },
+  "about": {
+    "title": "Über Uns",
+    "welcome": "WILLKOMMEN BEI GERUS",
+    "description": "Wir sind ein Outsourcing-Studio für Webentwicklung, mobile Apps, KI-Integration und Telegram-Bots. Wir bieten Lösungen mit einem Team hochqualifizierter Experten. Wir arbeiten mit Startups, KMUs und Investoren zusammen und bieten wettbewerbsfähige Produkte.",
+    "sections": {
+      "team": "TEAM",
+      "focus": "FOKUS",
+      "analysis": "ANALYSE",
+      "value": "WERT"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "header": {
+      "first": "HABEN",
+      "second": "SIE",
+      "third": "FRAGEN"
+    },
+    "questions": {
+      "standout": "Was zeichnet Ihr Team aus?",
+      "industries": "Mit welchen Branchen arbeiten Sie?",
+      "complex": "Wie handhaben Sie komplexe Projekte?",
+      "blockchain": "Arbeiten Sie nur mit Blockchain?",
+      "process": "Wie sieht Ihr Entwicklungsprozess aus?",
+      "quality": "Wie sichern Sie Qualität?",
+      "scale": "Kann nach Launch skaliert werden?",
+      "start": "Wie können wir zusammenarbeiten?"
+    },
+    "answers": {
+      "standout": "Wir sind ein Team aus Senior-Ingenieuren, Designern und Strategen mit langjähriger Software-Entwicklungserfahrung.",
+      "industries": "Wir arbeiten mit Fintech, Gaming, E-Commerce, Immobilien und Gesundheit.",
+      "complex": "Wir folgen einem agilen Ansatz mit überschaubaren Phasen und kontinuierlicher Kommunikation.",
+      "blockchain": "Nein, wir entwickeln auch Web- und Mobile-Apps, 3D-Lösungen und Unternehmenssoftware.",
+      "process": "Wir beginnen mit Analyse, Prototyping, Sprint-Entwicklung und Optimierung.",
+      "quality": "Wir führen automatisierte und manuelle Tests, Sicherheitsaudits und Optimierung durch.",
+      "scale": "Ja! Wir bauen skalierbare Produkte mit kontinuierlicher Unterstützung.",
+      "start": "Kontaktieren Sie uns! Teilen Sie Projektdetails, wir besprechen Strategien."
+    }
+  },
+  "roadmap": {
+    "title": "PRINCIPLES",
+    "sections": {
+      "team": {
+        "title": "TEAM-FOKUS",
+        "description": "Jeder arbeitet mit bevorzugten Tools an gemeinsamen Zielen."
+      },
+      "partners": {
+        "title": "PARTNER",
+        "description": "Wir helfen Kunden, schnell vom Konzept zum MVP zu gelangen."
+      },
+      "security": {
+        "title": "SICHERHEIT",
+        "description1": "Sicherheit ist grundlegend für alles, was wir tun.",
+        "description2": "Wir gewährleisten Codeschutz in jeder Phase."
+      },
+      "structure": {
+        "title": "STRUKTUR +KRAFT",
+        "description": "Schönheit liegt in gut strukturierten Lösungen. Wir bauen skalierbare Systeme."
+      }
+    }
+  },
+  "rules": {
+    "title": "REGELN",
+    "subtitle": "DER ZUSAMMENARBEIT",
+    "items": {
+      "1": "Kunden liefern detaillierte technische Spezifikationen.",
+      "2": "Wir bieten verschiedene Zahlungsoptionen.",
+      "3": "Regelmäßige Updates via Jira, Trello oder Asana."
+    }
+  },
+  "stack": {
+    "title": {
+      "first": "UNSERE TECHNOLOGIE",
+      "second": "STACK"
+    },
+    "sections": {
+      "frontend": "FRONTEND",
+      "backend": "BACKEND",
+      "blockchain": "BLOCKCHAIN",
+      "devops": "DEVOPS"
+    }
+  },
+  "team": {
+    "title": "Unser Team",
+    "description": "Lernen Sie unser professionelles Team kennen"
+  },
+  "gallery": {
+    "title": "FÄLLE",
+    "devstack": "ENTWICKLUNGSSTACK:",
+    "details": "DETAILS"
+  },
+  "language": "Sprache",
+  "footer": {
+    "allRights": "Alle Rechte vorbehalten",
+    "home": "Startseite",
+    "contactUs": "Kontakt"
+  },
+  "contactModal": {
+    "title": "KONTAKTIEREN SIE UNS",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon (optional)",
+    "message": "Nachricht",
+    "submit": "ABSENDEN",
+    "sending": "WIRD GESENDET...",
+    "successMessage": "Ihre Nachricht wurde erfolgreich gesendet! Wir werden Sie in Kürze kontaktieren.",
+    "errors": {
+      "nameRequired": "Bitte geben Sie Ihren Namen ein",
+      "emailRequired": "Bitte geben Sie Ihre E-Mail-Adresse ein",
+      "emailInvalid": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "phoneInvalid": "Bitte geben Sie eine gültige Telefonnummer ein",
+      "messageRequired": "Bitte geben Sie Ihre Nachricht ein",
+      "messageTooShort": "Die Nachricht muss mindestens 10 Zeichen lang sein"
+    }
+  },
+  "services": {
+    "title": "DIENSTLEISTUNGEN",
+    "mobileApps": "MOBILE ANWENDUNGEN FÜR ANDROID UND IOS",
+    "mobileAppsDesc": "Vollständige Entwicklung mobiler Anwendungen für Android und iOS: von der Idee und dem Design bis zur Plattformbereitstellung. Wir erstellen Apps mit intuitiver Benutzeroberfläche, hoher Leistung und Zuverlässigkeit, zugeschnitten auf Ihre Geschäftsanforderungen.",
+    "chatIntegration": "CHAT-KI-INTEGRATION",
+    "devStack": "ENTWICKLUNGSSTACK:",
+    "moreDetails": "DETAILS",
+    "aiAnalytics": "KI-GESTÜTZTES ANALYSE-DASHBOARD",
+    "aiDescription": "Datenvisualisierungs- und Analysesystem mit KI-Assistent für Erkenntnisse und Trendanalysen.",
+    "dataAnalytics": "DATENANALYSE UND VISUALISIERUNG",
+    "tokenDropper": "TOKENDROPPER: SOLANA-TOKEN-VERTEILER",
+    "tokenDropperDesc": "Automatisiertes Token-Verteilungssystem für die Solana-Blockchain. Funktionen umfassen Multi-Wallet-Unterstützung, Gas-Optimierung und anpassbare Verteilungsstrategien.",
+    "treesAirdrop": "TREESAIRDROP: NFT-PRÄGESYSTEM",
+    "treesAirdropDesc": "Fortschrittliche NFT-Prägeplattform für NFT-Inhaber mit automatisiertem Verifizierungs- und Verteilungssystem.",
+    "nftStaking": "NFT-STAKING-PLATTFORM",
+    "nftStakingDesc": "Umfassendes NFT-Staking-System auf Solana mit Belohnungsverteilung und Stake-Management-Funktionen.",
+    "ruffles": "RUFFLES: NFT-VERLOSUNGSPLATTFORM",
+    "rufflesDesc": "Dezentralisierte NFT-Verlosungsplattform auf Solana mit fairer Verteilung und automatisierter Gewinnerauswahl.",
+    "pyrobattle": "PYROBATTLE: NFT-KAMPFPLATTFORM",
+    "pyrobattleDesc": "NFT-basierte Kampfplattform mit Staking-Mechanik und strategischen Gameplay-Elementen.",
+    "tablets": "TABLETS: EVENT-MANAGEMENT-SYSTEM",
+    "tabletsDesc": "Umfassendes Spiel-Event-Management-System mit Echtzeit-Tracking und Teilnehmer-Engagement-Funktionen.",
+    "secureMobile": "SICHERE MOBILE BANKING-ANWENDUNG",
+    "secureMobileDesc": "Funktionsreiche mobile Banking-Anwendung mit fortschrittlichen Sicherheitsmaßnahmen und benutzerfreundlicher Oberfläche.",
+    "telegramScraper": "TELEGRAM-KANAL-SCRAPER",
+    "telegramScraperDesc": "Automatisiertes System zum Extrahieren und Analysieren von Daten aus privaten Telegram-Kanälen mit anpassbaren Filtern.",
+    "twitterAutomation": "TWITTER-AUTOMATISIERUNGSSYSTEM",
+    "twitterAutomationDesc": "Umfassende Twitter-Kontoverwaltungs- und Automatisierungsplattform mit Analysen.",
+    "telegramInvite": "TELEGRAM-EINLADUNGSWETTBEWERBS-BOT",
+    "telegramInviteDesc": "Bot zur Verwaltung von Empfehlungswettbewerben in Telegram-Kanälen mit automatisierter Nachverfolgung und Verifizierung.",
+    "categories": {
+      "all": "Alle",
+      "blockchain": "Blockchain & DeFi",
+      "gaming": "Gaming & Events",
+      "ai": "KI & Analytik",
+      "mobile": "Mobile & Banking",
+      "automation": "Automatisierungstools"
+    },
+    "ecommerce": {
+      "title": "E-COMMERCE-LÖSUNGEN",
+      "description": "Erstellung moderner E-Commerce-Plattformen mit erweiterten Funktionen. Wir entwickeln sichere, skalierbare Online-Shops, die eine hervorragende Benutzererfahrung bieten."
+    },
+    "aiChatbots": {
+      "title": "KI-INTEGRIERTE SOFTWARE UND CHATBOTS",
+      "description": "Wir erstellen intelligente Chatbots und Software, die mit künstlicher Intelligenz und OpenAI API integriert ist. Unsere Lösungen helfen, die Kundenkommunikation zu automatisieren und Geschäftsprozesse zu verbessern."
+    },
+    "3dDevelopment": {
+      "title": "3D-ENTWICKLUNG: VON SPIELEN BIS ZU MODELLEN",
+      "description": "Entwicklung von 3D-Grafiken und -Modellen für verschiedene Bedürfnisse – von Spielprojekten bis hin zu industriellen Anwendungen. Wir erstellen Visualisierungen, die durch ihre Detailtreue und Realismus beeindrucken."
+    },
+    "smartContracts": {
+      "title": "SMART CONTRACTS UND DEFI-LÖSUNGEN",
+      "description": "Wir implementieren fortschrittliche Blockchain-Lösungen, einschließlich der Erstellung von Smart Contracts und dezentralen Finanzanwendungen (DeFi). Unsere Lösungen gewährleisten Sicherheit und Transparenz bei Operationen im digitalen Raum."
+    },
+    "webApplications": {
+      "title": "WEB-ANWENDUNGEN STUFEN 1-3",
+      "description": "Entwicklung hochwertiger Web-Anwendungen – von einfachen Websites bis hin zu komplexen Unternehmensplattformen. Wir erstellen Lösungen, die leicht skalierbar sind, sich in andere Systeme integrieren und Datensicherheit gewährleisten."
+    },
+    "cloudSolutions": {
+      "title": "CLOUD-LÖSUNGEN UND DEVOPS",
+      "description": "Entwicklung und Bereitstellung von Cloud-basierten Lösungen mit modernen DevOps-Praktiken. Wir gewährleisten hohe Verfügbarkeit, Skalierbarkeit und Sicherheit Ihrer Anwendungen."
+    },
+    "cybersecurity": {
+      "title": "CYBERSICHERHEITSLÖSUNGEN",
+      "description": "Implementierung robuster Cybersicherheitsmaßnahmen zum Schutz digitaler Vermögenswerte. Wir bieten umfassende Sicherheitslösungen für Web- und mobile Anwendungen."
+    },
+    "iotDevelopment": {
+      "title": "IOT-ENTWICKLUNG",
+      "description": "Entwicklung von Internet-of-Things-Lösungen für verschiedene Branchen. Wir erstellen vernetzte Geräte-Ökosysteme mit zuverlässiger Datenerfassung und -verarbeitung."
+    },
+    "machineLearning": {
+      "title": "MACHINE-LEARNING-LÖSUNGEN",
+      "description": "Implementierung von Machine-Learning-Modellen für die Geschäftsautomatisierung. Wir entwickeln KI-gestützte Lösungen, die die Effizienz verbessern und die Entscheidungsfindung unterstützen."
+    },
+    "apiDevelopment": {
+      "title": "API-ENTWICKLUNG UND -INTEGRATION",
+      "description": "Entwicklung robuster APIs und Integrationslösungen. Wir erstellen zuverlässige Schnittstellen für die Systemkommunikation und den Datenaustausch."
+    }
+  }
+}

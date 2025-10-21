@@ -1,0 +1,305 @@
+/* Общий контейнер */
+.Stack {
+    position: relative;
+    height: 920px;
+    background: url("../../images/Stack.webp") no-repeat center top;
+    background-size: contain;
+    will-change: transform;
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+/* Адаптивность до 480px */
+@media (max-width: 480px) {
+    .Stack {
+        background: url("../../images/Stack_mob.jpg") no-repeat center top;
+        height: 1006px;
+        background-size: contain;
+        will-change: transform;
+        transform: translateZ(0);
+        backface-visibility: hidden;
+    }
+}
+
+/* Адаптивность до 1020px */
+@media (max-width: 1020px) {
+    .Stack {
+        height: 677px;
+        background-size: contain;
+    }
+}
+
+/* Контейнер для ограниченной ширины */
+.block {
+    width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Корректировка ширины при сужении экрана */
+@media (max-width: 1020px) {
+    .block {
+        width: 720px;
+    }
+}
+@media (max-width: 740px) {
+    .block {
+        width: 480px;
+    }
+    .Stack {
+        background: url("../../images/Stack_mob.jpg") no-repeat center top;
+        height: 1312px;
+        background-size: contain;
+        will-change: transform;
+        transform: translateZ(0);
+        backface-visibility: hidden;
+    }
+}
+@media (max-width: 495px) {
+    .block {
+        width: 100%;
+    }
+}
+
+/* Абсолютное позиционирование внутренних элементов */
+.Stack__box {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    /* Можно при желании задать max-width или отступы */
+}
+
+/* Пример стилей для заголовков */
+.Stack__ourTech {
+    position: absolute;
+    top: 40px;
+    left: 160px;
+    font-size: 24px;
+    letter-spacing: 2px;
+    /* остальные стили текста по вкусу */
+}
+.Stack__stack {
+    position: absolute;
+    top: 40px;
+    left: 640px;
+    color: black;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+/* Пример для названий разделов */
+.Stack__frontendTitle {
+    position: absolute;
+    top: 160px;
+    left: 210px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Stack__backendTitle {
+    position: absolute;
+    top: 260px;
+    left: 500px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.Stack__blockchainTitle {
+    position: absolute;
+    top: 550px;
+    left: 110px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.Stack__devopsTitle {
+    position: absolute;
+    top: 650px;
+    left: 700px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Списки технологий (можно адаптировать под ваши иконки) */
+.Stack__frontendList {
+    position: absolute;
+    top: 160px; /* чуть ниже заголовка FRONTEND */
+    left: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.Stack__backendList {
+    position: absolute;
+    top: 160px; /* чуть ниже заголовка BACKEND */
+    left: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.Stack__blockchainList {
+    position: absolute;
+    top: 360px; /* чуть ниже заголовка BLOCKCHAIN */
+    left: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.Stack__devopsList {
+    position: absolute;
+    top: 360px; /* чуть ниже заголовка DEVOPS */
+    left: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Адаптивные правки под разные ширины экрана */
+@media (max-width: 1020px) {
+    .Stack__ourTech {
+        top: 30px;
+        left: 90px;
+        font-size: 16px;
+    }
+    .Stack__stack {
+        top: 30px;
+        left: 450px;
+        font-size: 16px;
+    }
+    .Stack__frontendTitle {
+        top: 120px;
+        left: 150px;
+        font-size: 16px;
+    }
+    .Stack__backendTitle {
+        top: 195px;
+        left: 370px;
+        font-size: 16px;
+    }
+    .Stack__blockchainTitle {
+        top: 410px;
+        left: 80px;
+        font-size: 16px;
+    }
+    .Stack__devopsTitle {
+        top: 480px;
+        left: 510px;
+        font-size: 16px;
+    }
+
+    .Stack__frontendList {
+        top: 130px;
+        left: 40px;
+    }
+    .Stack__backendList {
+        top: 130px;
+        left: 300px;
+    }
+    .Stack__blockchainList {
+        top: 280px;
+        left: 40px;
+    }
+    .Stack__devopsList {
+        top: 280px;
+        left: 300px;
+    }
+}
+
+@media (max-width: 740px) {
+    /* Можно менять ещё координаты для маленьких экранов */
+    .Stack__ourTech {
+        top: 25px;
+        left: 50px;
+        font-size: 16px;
+    }
+    .Stack__stack {
+        top: 25px;
+        left: 370px;
+        font-size: 16px;
+    }
+    .Stack__frontendTitle {
+        top: 135px;
+        left: 110px;
+        font-size: 16px;
+    }
+    .Stack__backendTitle {
+        top: 420px;
+        left: 270px;
+        font-size: 16px;
+    }
+    .Stack__blockchainTitle {
+        top: 710px;
+        left: 120px;
+        font-size: 16px;
+    }
+    .Stack__devopsTitle {
+        top: 999px;
+        left: 200px;
+        font-size: 16px;
+    }
+    .Stack__frontendList {
+        top: 110px;
+        left: 20px;
+    }
+    .Stack__backendList {
+        top: 110px;
+        left: 200px;
+    }
+    .Stack__blockchainList {
+        top: 240px;
+        left: 20px;
+    }
+    .Stack__devopsList {
+        top: 240px;
+        left: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Ещё более мелкая верстка */
+    .Stack__ourTech {
+        top: 22px;
+        left: 40px;
+        font-size: 16px;
+    }
+    .Stack__stack {
+        top: 22px;
+        left: 320px;
+        font-size: 16px;
+    }
+    .Stack__frontendTitle {
+        top: 115px;
+        left: 110px;
+        font-size: 16px;
+    }
+    .Stack__backendTitle {
+        top: 380px;
+        left: 240px;
+        font-size: 16px;
+    }
+    .Stack__blockchainTitle {
+        top: 650px;
+        left: 120px;
+        font-size: 16px;
+    }
+    .Stack__devopsTitle {
+        top: 915px;
+        left: 180px;
+        font-size: 16px;
+    }
+
+    .Stack__frontendList {
+        top: 80px;
+        left: 10px;
+    }
+    .Stack__backendList {
+        top: 80px;
+        left: 160px;
+    }
+    .Stack__blockchainList {
+        top: 180px;
+        left: 10px;
+    }
+    .Stack__devopsList {
+        top: 180px;
+        left: 160px;
+    }
+}

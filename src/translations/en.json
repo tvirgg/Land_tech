@@ -1,0 +1,203 @@
+{
+  "header": {
+    "title": "GERUS LAB",
+    "brand": "GERUS"
+  },
+  "contact": {
+    "button": "CONTACT US"
+  },
+  "about": {
+    "title": "About Us",
+    "welcome": "WELCOME TO GERUS",
+    "description": "We are an outsourcing studio specializing in web development, mobile applications, AI integration, and creating Telegram bots. We offer solutions for your business with a fast-growing team of highly qualified professionals. We work with startups, small and medium-sized businesses, as well as investors, offering competitive products that remain relevant in a constantly changing market.",
+    "sections": {
+      "team": "TEAM",
+      "focus": "FOCUS",
+      "analysis": "ANALYSIS",
+      "value": "VALUE"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "header": {
+      "first": "DO YOU",
+      "second": "HAVE",
+      "third": "QUESTIONS"
+    },
+    "questions": {
+      "standout": "What makes your team stand out?",
+      "industries": "What industries do you work with?",
+      "complex": "How do you handle complex projects?",
+      "blockchain": "Do you only work with blockchain projects?",
+      "process": "What's your development process like?",
+      "quality": "How do you ensure quality?",
+      "scale": "Can you scale a project after launch?",
+      "start": "How can we start working together?"
+    },
+    "answers": {
+      "standout": "We are a team of senior engineers, designers, and product strategists with years of experience in software development. Our expertise spans blockchain, 3D solutions, web, and mobile applications, allowing us to build complex, high-performance digital products.",
+      "industries": "We collaborate with a diverse range of industries, including fintech, gaming, e-commerce, real estate, and healthcare. Our solutions are tailored to meet the specific needs of each industry, ensuring scalability and efficiency.",
+      "complex": "We follow an agile approach, breaking projects into manageable phases with clear milestones. Our team ensures continuous communication, iterative development, and rigorous testing to deliver high-quality products on time.",
+      "blockchain": "No, while we have deep expertise in blockchain, we also develop cutting-edge web and mobile applications, interactive 3D solutions, and enterprise-grade software. Our experience covers both centralized and decentralized technologies.",
+      "process": "We start with an in-depth project analysis, followed by wireframing and prototyping. Development is carried out in sprints with regular updates. Finally, we perform thorough testing and optimization before deployment.",
+      "quality": "Every project goes through multiple testing stages, including automated and manual testing. Our team conducts security audits, performance optimizations, and usability testing to ensure a flawless final product.",
+      "scale": "Yes! We build products with scalability in mind. Whether it's handling more users, adding new features, or expanding to new markets, we provide ongoing support and upgrades to keep your project growing.",
+      "start": "Just reach out to us! Share your project details, and we'll discuss your goals, define the scope, and provide a tailored development strategy. Let's bring your vision to life!"
+    }
+  },
+  "roadmap": {
+    "title": "PRINCIPLES",
+    "sections": {
+      "team": {
+        "title": "FOCUS ON THE TEAM",
+        "description": "Each of us works towards achieving common goals using our preferred tools, whether it be in the realm of design, development, or any other stage of the process."
+      },
+      "partners": {
+        "title": "PARTNERS",
+        "description": "We empower our clients to fast-track their journey from concept to concrete results, bringing their first MVP to life."
+      },
+      "security": {
+        "title": "SAFEGUARD",
+        "description1": "Security is a fundamental principle in everything we do. Safeguarding our clients' trust is our top priority, ensuring that protection and confidentiality remain at the heart of our approach.",
+        "description2": "We ensure that code remains isolated from leaks, safeguarding it with strict security measures at every stage."
+      },
+      "structure": {
+        "title": "STRUCTURE +THE POWER",
+        "description": "Beauty lies in well-structured, thoughtful solutions. With clean architecture, logical organization, and clarity in code, efficiency becomes effortless. Built for scalability, our systems grow and adapt without compromising integrity or performance."
+      }
+    }
+  },
+  "rules": {
+    "title": "RULES",
+    "subtitle": "OF COLLABORATION",
+    "items": {
+      "1": "Clients provide a detailed technical specification before the project starts.",
+      "2": "We offer multiple payment options: fixed price, hourly rate, or sprint-based payments.",
+      "3": "Clients receive regular updates via Jira, Trello, or Asana."
+    }
+  },
+  "stack": {
+    "title": {
+      "first": "OUR TECHNOLOGY",
+      "second": "STACK"
+    },
+    "sections": {
+      "frontend": "FRONTEND",
+      "backend": "BACKEND",
+      "blockchain": "BLOCKCHAIN",
+      "devops": "DEVOPS"
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Meet our professional team"
+  },
+  "gallery": {
+    "title": "CASES",
+    "devstack": "DEVELOPMENT STACK:",
+    "details": "SEE DETAILS"
+  },
+  "language": "Language",
+  "footer": {
+    "allRights": "All rights reserved",
+    "home": "Home",
+    "contactUs": "Contact us"
+  },
+  "contactModal": {
+    "title": "CONTACT US",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "submit": "SUBMIT",
+    "sending": "SENDING...",
+    "successMessage": "Your message has been sent successfully! We will contact you soon.",
+    "errors": {
+      "nameRequired": "Please enter your name",
+      "emailRequired": "Please enter your email",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneInvalid": "Please enter a valid phone number",
+      "messageRequired": "Please enter your message",
+      "messageTooShort": "Message must be at least 10 characters long"
+    }
+  },
+  "services": {
+    "title": "SERVICES",
+    "mobileApps": "MOBILE APPLICATIONS FOR ANDROID AND IOS",
+    "mobileAppsDesc": "Full-cycle development of mobile applications for Android and iOS: from idea and design to platform deployment. We create apps with an intuitive interface, high performance, and reliability, tailored to your business needs.",
+    "chatIntegration": "CHAT2DESK AI INTEGRATION",
+    "devStack": "DEVELOPMENT STACK:",
+    "moreDetails": "SEE DETAILS",
+    "aiAnalytics": "AI-POWERED ANALYTICS DASHBOARD",
+    "aiDescription": "Data visualization and analytics system with AI assistant for insights and trend analysis.",
+    "dataAnalytics": "DATA ANALYTICS AND VISUALIZATION",
+    "tokenDropper": "TOKENDROPPER: SOLANA TOKEN DISTRIBUTOR",
+    "tokenDropperDesc": "Automated token distribution system for Solana blockchain. Features include multi-wallet support, gas optimization, and customizable distribution strategies.",
+    "treesAirdrop": "TREESAIRDROP: NFT MINTING SYSTEM",
+    "treesAirdropDesc": "Advanced NFT minting platform for NFT holders with automated verification and distribution system.",
+    "nftStaking": "NFT STAKING PLATFORM",
+    "nftStakingDesc": "Comprehensive NFT staking system on Solana with reward distribution and stake management features.",
+    "ruffles": "RUFFLES: NFT RAFFLE PLATFORM",
+    "rufflesDesc": "Decentralized NFT raffle platform on Solana with fair distribution and automated winner selection.",
+    "pyrobattle": "PYROBATTLE: NFT COMBAT PLATFORM",
+    "pyrobattleDesc": "NFT-based combat platform with staking mechanics and strategic gameplay elements.",
+    "tablets": "TABLETS: EVENT MANAGEMENT SYSTEM",
+    "tabletsDesc": "Comprehensive game event management system with real-time tracking and participant engagement features.",
+    "secureMobile": "SECURE MOBILE BANKING",
+    "secureMobileDesc": "Feature-rich mobile banking application with advanced security measures and user-friendly interface.",
+    "telegramScraper": "TELEGRAM CHANNEL SCRAPER",
+    "telegramScraperDesc": "Automated system for extracting and analyzing data from private Telegram channels with customizable filters.",
+    "twitterAutomation": "TWITTER AUTOMATION SYSTEM",
+    "twitterAutomationDesc": "Comprehensive Twitter account management and automation platform with analytics.",
+    "telegramInvite": "TELEGRAM INVITE CONTEST BOT",
+    "telegramInviteDesc": "Bot for managing referral contests in Telegram channels with automated tracking and verification.",
+    "categories": {
+      "all": "All",
+      "blockchain": "Blockchain & DeFi",
+      "gaming": "Gaming & Events",
+      "ai": "AI & Analytics",
+      "mobile": "Mobile & Banking",
+      "automation": "Automation Tools"
+    },
+    "ecommerce": {
+      "title": "E-COMMERCE SOLUTIONS",
+      "description": "Creation of modern e-commerce platforms with advanced features. We develop secure, scalable online stores that provide excellent user experience."
+    },
+    "aiChatbots": {
+      "title": "AI-INTEGRATED SOFTWARE AND CHATBOTS",
+      "description": "We create intelligent chatbots and software integrated with artificial intelligence and OpenAI API. Our solutions help automate customer communication and improve business processes."
+    },
+    "3dDevelopment": {
+      "title": "3D DEVELOPMENT: FROM GAMES TO MODELS",
+      "description": "Development of 3D graphics and models for various needs – from game projects to industrial applications. We create visualizations that impress with their detail and realism."
+    },
+    "smartContracts": {
+      "title": "SMART CONTRACTS AND DEFI SOLUTIONS",
+      "description": "We implement advanced blockchain solutions, including the creation of smart contracts and decentralized financial (DeFi) applications. Our solutions ensure security and transparency of operations in the digital space."
+    },
+    "webApplications": {
+      "title": "WEB APPLICATIONS 1-3 LEVELS",
+      "description": "Development of high-quality web applications – from simple websites to complex corporate platforms. We create solutions that are easily scalable, integrate with other systems, and ensure data security."
+    },
+    "cloudSolutions": {
+      "title": "CLOUD SOLUTIONS AND DEVOPS",
+      "description": "Development and deployment of cloud-based solutions with modern DevOps practices. We ensure high availability, scalability, and security of your applications."
+    },
+    "cybersecurity": {
+      "title": "CYBERSECURITY SOLUTIONS",
+      "description": "Implementation of robust cybersecurity measures to protect digital assets. We provide comprehensive security solutions for web and mobile applications."
+    },
+    "iotDevelopment": {
+      "title": "IOT DEVELOPMENT",
+      "description": "Development of Internet of Things solutions for various industries. We create connected device ecosystems with reliable data collection and processing."
+    },
+    "machineLearning": {
+      "title": "MACHINE LEARNING SOLUTIONS",
+      "description": "Implementation of machine learning models for business automation. We develop AI-powered solutions that improve efficiency and decision-making."
+    },
+    "apiDevelopment": {
+      "title": "API DEVELOPMENT AND INTEGRATION",
+      "description": "Development of robust APIs and integration solutions. We create reliable interfaces for system communication and data exchange."
+    }
+  }
+}

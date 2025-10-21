@@ -1,0 +1,293 @@
+.Wrapper{
+    /*/min-height: 80vh;/*/
+}
+.header{
+    width: 100%;
+    height: 40px;
+    background: radial-gradient(57.14% 29990.1% at 103.37% 100%, #9EECF6 0%, #7DE0ED 39.06%, #000000 100%);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.header_right{
+    display: flex;
+    flex-direction: row;
+    margin-left: auto;
+    margin-right: 12px;
+    align-items: center;
+    gap: 20px;
+}
+
+.language-selector {
+    display: flex;
+    gap: 8px;
+    position: relative;
+}
+
+.lang-dropdown-btn {
+    background: transparent;
+    border: 1px solid #9EECF6;
+    color: #fff;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    min-width: 40px;
+    text-align: center;
+}
+
+.lang-dropdown-btn:hover {
+    background: rgba(158, 236, 246, 0.1);
+}
+
+.lang-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid #9EECF6;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 4px;
+    z-index: 100;
+    min-width: 60px;
+}
+
+.lang-btn {
+    background: transparent;
+    border: none;
+    color: #fff;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.lang-btn:hover {
+    background: rgba(158, 236, 246, 0.1);
+}
+
+.lang-btn.active {
+    background: #9EECF6;
+    color: #000;
+}
+.header_label{
+    font-style: normal;
+    font-weight: normal;
+    font-size: 18px;
+    margin-left: 12px;
+}
+.Wrapper_contain{
+    height: 588px;
+    width: 100%;
+    background: url("../../images/wrapp_back.png") no-repeat top;
+    background-size: cover;
+    position: relative;
+}
+.mint_btn{
+    position: absolute;
+    left: 0;
+    width: 20%;
+    height: 98.5px;
+    top: 293.4px;
+    background: #9BE3EC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.Label{
+   position: absolute;
+    top: 116px;
+    font-size: 100px;
+    font-style: normal;
+    font-weight: normal;
+}
+.main_roobt{
+    position: absolute;
+    right: -50px;
+    width: 505px;
+    top: 82px;
+}
+.header_right__a{
+    display: flex;
+    align-items: center;
+}
+.header_right__a_svg{
+    height: 18px;
+    width: 18px;
+}
+.tw{
+    margin-left: 20px;
+    margin-top: -3px;
+}
+.Wrapper_vector{
+    position: absolute;
+    bottom: 125px;
+    left: 0;
+    width: 535px;
+    height: 42px;
+}
+.header_icon{
+    height: 25px;
+    width: 25px;
+}
+.robotic_mob{
+    display: none;
+}
+@media (max-width: 1020px) {
+    .Wrapper_contain{
+        width: 100%;
+        background: url("../../images/wrapp_back720.png") no-repeat top;
+        background-size: contain;
+        height: 480px;
+    }
+    .Label{
+        position: absolute;
+        top: 98px;
+        font-size: 80px;
+        font-style: normal;
+        font-weight: normal;
+    }
+    .mint_btn{
+        position: absolute;
+        left: 0;
+        width: 22.222%;
+        height: 79.5px;
+        top: 320px;
+    }
+    .main_roobt{
+        position: absolute;
+        right: -30px;
+        width: 400px;
+        height: 397px;
+        top: 83px;
+    }
+    .Wrapper_vector{
+        bottom: 25px;
+        left: 0;
+        width: 371px;
+        height: 27px;
+    }
+}
+@media (max-width: 740px) {
+    .Wrapper_contain{
+        background: url("../../images/wrapp_back480.png") no-repeat top;
+        background-size: contain;
+        height: 640px;
+        text-align: center;
+    }
+    .Label{
+        position: relative;
+        top: 107px;
+        font-size: 68px;
+        text-align: center;
+    }
+    .mint_btn{
+        width: 160px;
+        height: 80px;
+        left: 160px;
+        top: 520px;
+        z-index: 3;
+        background: #4ba5ae;
+    }
+    .main_roobt{
+        display: none;
+    }
+    .robotic_mob{
+        display: block;
+        position: relative;
+        right: 0;
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        bottom: -45px;
+    }
+    .Wrapper_vector{
+        display: none;
+    }
+}
+@media (max-width: 495px) {
+    .Wrapper_contain {
+        /*/
+        height: calc(100vh - 40px);
+         */
+    }
+    .Label{
+        position: relative;
+        top: 90px;
+        font-size: 48px;
+        text-align: center;
+    }
+    .mint_btn{
+        position: relative;
+        width: 33.33%;
+        height: 60px;
+        margin-left: auto;
+        margin-right: auto;
+        left: auto;
+        top: 440px;
+    }
+}
+@media (max-width: 360px) {
+    .Label{
+        top: 80px;
+        font-size: 40px;
+    }
+    .mint_btn{
+        position: relative;
+        width: 33.33%;
+        height: 60px;
+        margin-left: auto;
+        margin-right: auto;
+        left: auto;
+        top: auto;
+        bottom: -350px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .robotic_mob{
+        bottom: -5vh;
+    }
+}
+@media (max-width: 460px) {
+    .robotic_mob{
+        bottom: -7vh;
+    }
+}
+@media (max-width: 430px) {
+    .robotic_mob{
+        bottom: -10vh;
+    }
+}
+@media (max-width: 390px) {
+    .robotic_mob{
+        bottom: -15vh;
+    }
+}
+
+@media (max-width: 360px) {
+    .mint_btn{
+        position: relative;
+        bottom: -20vh;
+    }
+}
+
+@media (max-width: 350px) {
+    .robotic_mob{
+        bottom: -20vh;
+    }
+}
+
+@media (max-width: 320px) {
+    .robotic_mob{
+        bottom: -25vh;
+    }
+}

@@ -1,0 +1,349 @@
+.gallery-open {
+    overflow-y: hidden !important;
+    overflow-x: scroll !important;
+}
+
+.Custgaler_sec{
+    position: fixed !important;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh !important;
+    overflow-y: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(0, 0, 0, 0.7);
+}
+
+.item{
+    width: 100%;
+}
+
+img { 
+    pointer-events: none;
+    -moz-user-select: none; 
+    -webkit-user-select: none; 
+    -ms-user-select: none; 
+    user-select: none;
+}
+
+.item_block {
+    padding: 10px 10px;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.item_block:hover {
+    padding: 0;
+    cursor: pointer;
+}
+
+.item_overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.item_block:hover .item_overlay {
+    opacity: 1;
+}
+
+.item_title {
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 16px;
+    font-family: 'Kharkiv_Tone', sans-serif;
+    line-height: 1.4;
+}
+
+.galerbody{
+    position: relative;
+    top: 400px;
+    background: black;
+    padding-bottom: 150px;
+    z-index: 999;
+}
+
+.galerbody__block_h1{
+    font-size: 37px;
+    position: relative;
+    top: -40px;
+}
+
+.galerbody_img{
+    position: absolute;
+    width: 300px;
+    right: 0;
+    top: 0;
+}
+
+.galerbody_container_MAIN{
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.alice-carousel__stage-item{
+    transition: 0.4s;
+}
+
+.reverse{
+    transform: rotate(180deg);
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -o-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+}
+
+.renderPrevButton, .renderNextButton{
+    display: flex;
+    z-index: 10;
+}
+
+.renderPrevButton{
+    margin-left: calc(100% - 185px);
+    position: relative;
+    bottom: 0px;
+    align-items: center;
+}
+
+.arrow_galer{
+    width: 185px;
+    transition: transform 0.3s ease;
+}
+
+.arrow_galer:hover {
+    transform: scale(1.1);
+}
+
+.renderNextButton{
+    align-items: center;
+}
+
+.alice-carousel__prev-btn, .alice-carousel__next-btn{
+    cursor: pointer;
+}
+
+.cust_galer_container{
+    width: 1400px;
+    height: 700px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: -20px;
+    margin: 0 auto;
+}
+
+.cust_galer_container_top__close{
+    float: right;
+    fill: rgba(255, 255, 255, 0.59);
+}
+
+.cust_galer_container_top__close:hover{
+    fill: rgb(255, 255, 255);
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.cust_galer_container_top{
+    height: 5%;
+}
+
+.cust_galer_container_main{
+    height: 95%;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: row;
+}
+
+.cust_galer_container_main__photo{
+    width: 50% !important;
+    background-size: contain !important;
+    background-position: center !important;
+    transition: background 0.5s ease-in-out;
+}
+
+.cust_galer_container_main__info {
+    width: 50%;
+    padding: 40px;
+    color: white;
+    background: linear-gradient(
+        to bottom, 
+        #0e1618 20%, 
+        #2b393c 50%, 
+        #073949 70%,
+        #041b1e 95%
+      );
+      
+      
+    overflow-y: auto;
+    opacity: 1;
+    transition: opacity 0.3s ease-in-out;
+    text-align: left;
+}
+
+.cust_galer_container_main__info.fade {
+    opacity: 0;
+}
+
+.cust_galer_container_main__info h2 {
+    font-size: 21px;
+    margin-bottom: 40px;
+    font-family: 'Kharkiv_Tone', sans-serif;
+    padding-top: 30px;
+    padding-right: 10px;
+    line-height: 1.3;
+    padding-left: 10px;
+}
+.cust_galer_container_main__info p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+@media (max-width: 980px) {
+    .cust_galer_container_main__info h2 {
+        font-size: 16px;
+        width: 90%;
+        margin-bottom: 15px;
+    }
+    .cust_galer_container_main__info p {
+        margin-bottom: 10px;
+        font-size: 16px;
+        width: 90%;
+    }
+}
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.tech-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.tech-item:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.cust_galer_container_bottom{
+    position: absolute;
+    bottom: -60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.cust_galer_container_bottom_block{
+    display: flex;
+    justify-content: space-around;
+    cursor: pointer;
+}
+
+@media (max-width: 1440px) {
+    .cust_galer_container {
+        width: 90%;
+        height: 600px;
+    }
+}
+
+@media (max-width: 980px) {
+    .cust_galer_container {
+        width: 90%;
+        height: auto;
+    }
+    .cust_galer_container_main {
+        flex-direction: column;
+    }
+    .cust_galer_container_main__photo,
+
+    .cust_galer_container_main__info {
+        width: 100%;
+        height: 30vh;
+    }
+    .cust_galer_container_main__photo {
+        height: 300px;
+    }
+    .cust_galer_container_main__info {
+        padding: 10px;
+    }
+    
+}
+
+@media (max-width: 675px) {
+    .cust_galer_container_top {
+        height: auto;
+        position: relative;
+        top: -10px;
+    }
+}
+
+@media (max-width: 420px) {
+    .cust_galer_container_top__close {
+        height: 55px;
+    }
+}
+
+@media (max-width: 400px) {
+    .arrow_galer {
+        width: 90%;
+    }
+}
+
+@media (max-width: 370px) {
+    .cust_galer_container_bottom_block {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    .renderPrevButton {
+        margin-left: auto;
+        position: relative;
+        bottom: 0px;
+        align-items: center;
+    }
+}
+
+.carousel__next-btn {
+    padding: 0 !important;
+}
+
+.alice-carousel__prev-btn, .alice-carousel__next-btn {
+    margin-top: 30px;
+    padding: 0;
+}
+@media (max-width: 480px) {
+    .cust_galer_container_main__info h2 {
+        font-size: 12px;
+        width: 90%;
+        margin-bottom: 15px;
+    }
+    .cust_galer_container_main__info p {
+        margin-bottom: 10px;
+        font-size: 12px;
+        width: 90%;
+    }
+}
